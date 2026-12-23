@@ -21,7 +21,7 @@
       <div class="brand"><div class="logo">F</div><div><b>FrameFlow</b><small>ALUMINUM &amp; GLASS</small></div></div>
       <div class="workspace"><span class="avatar">AG</span><div><b id="companyLabel">Aluminum &amp; Glass</b><small>Business workspace</small></div><span class="workspace-caret">⌄</span></div>
       <div class="nav-label">WORKSPACE</div>
-      <nav aria-label="Main navigation">
+      <nav id="mainNavigation" aria-label="Main navigation">
         <button class="nav active" data-page="dashboard"><i>▦</i><span>Overview</span></button>
         <button class="nav" data-page="quotes"><i>▤</i><span>Quotations</span><span id="quoteCount" class="badge">0</span></button>
         <button class="nav" data-page="sales"><i>↗</i><span>Sales</span><span id="saleCount" class="badge">0</span></button>
@@ -36,12 +36,14 @@
         <div class="role"><span class="online"></span><div><b id="userLabel">Signed in</b><small id="roleLabel">Administrator</small></div></div>
       </div>
     </aside>
+    <button class="nav-scrim" data-action="close-nav" aria-label="Close navigation" tabindex="-1"></button>
     <main>
       <header>
+        <button class="mobile-menu-toggle" data-action="toggle-nav" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNavigation"><span aria-hidden="true">☰</span></button>
         <div class="crumb"><span class="crumb-label">WORKSPACE</span><span class="crumb-divider">/</span><b id="crumb">Overview</b></div>
         <div class="head-actions">
           <button class="btn install-app" id="installApp" data-action="install-app">Install app</button>
-          <button class="btn primary header-new" data-action="new-quote">＋ <span>New quotation</span></button>
+          <button class="btn primary header-new" data-action="new-quote" aria-label="New quotation">＋ <span>New quotation</span></button>
           <div class="user"><span class="avatar purple">FF</span><div><b id="headerUser">Signed in</b><small id="headerRole">Administrator</small></div></div>
           <button class="btn signout" data-action="logout" aria-label="Sign out">↗ <span>Sign out</span></button>
         </div>
